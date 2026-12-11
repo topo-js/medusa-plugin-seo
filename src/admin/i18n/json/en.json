@@ -1,0 +1,73 @@
+{
+  "topojsSeo": {
+    "title": "SEO",
+    "edit": "Edit SEO",
+    "actions": {
+      "edit": "Edit",
+      "translations": "Translations",
+      "reset": "Reset",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "empty": "Search engines and social networks use the default title, description and image.",
+    "preview": {
+      "google": "Google preview",
+      "social": "Social share preview"
+    },
+    "sections": {
+      "search": "Search engines",
+      "social": "Social networks (Open Graph)",
+      "advanced": "Advanced"
+    },
+    "fields": {
+      "robots": "Robots",
+      "title": "Title",
+      "titleHint": "Shown as the result's headline. Empty: the title of {{entity}}.",
+      "description": "Meta description",
+      "descriptionHint": "Shown under the title in search results. Empty: the start of the description of {{entity}}.",
+      "canonicalUrl": "Canonical URL",
+      "canonicalUrlHint": "Only when another URL holds the same content. An absolute URL or a path like /products/shirt.",
+      "noindex": "Hide from search engines (noindex)",
+      "noindexHint": "Search engines don't list this page.",
+      "nofollow": "Don't follow links (nofollow)",
+      "nofollowHint": "Search engines don't follow the links on this page.",
+      "ogTitle": "Share title",
+      "ogTitleHint": "Empty: the SEO title.",
+      "ogDescription": "Share description",
+      "ogDescriptionHint": "Empty: the meta description.",
+      "ogImage": "Share image",
+      "ogImageHint": "1200 × 630 px recommended. Empty: the image of {{entity}}.",
+      "structuredData": "Structured data (JSON-LD)",
+      "structuredDataHint": "A schema.org object added to the page, e.g. {\"@type\": \"FAQPage\", ...}.",
+      "upload": "Upload",
+      "remove": "Remove"
+    },
+    "counter": "{{count}} / {{recommended}}",
+    "counterOver": "{{count}} / {{recommended}}: may be cut",
+    "values": {
+      "default": "Default",
+      "indexed": "Indexed, links followed"
+    },
+    "errors": {
+      "url": "Use an absolute URL (https://...) or a path starting with /",
+      "json": "Must be a valid JSON object",
+      "tooLong": "At most {{max}} characters"
+    },
+    "reset": {
+      "title": "Reset SEO?",
+      "description": "The SEO fields are removed and the defaults are used again.",
+      "confirm": "Reset"
+    },
+    "toast": {
+      "saved": "SEO saved",
+      "reset": "SEO reset",
+      "saveFailed": "Could not save: {{message}}",
+      "uploadFailed": "Could not upload the image: {{message}}"
+    },
+    "entities": {
+      "product": "the product",
+      "category": "the category",
+      "collection": "the collection"
+    }
+  }
+}

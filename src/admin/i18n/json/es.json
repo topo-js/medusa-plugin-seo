@@ -1,0 +1,73 @@
+{
+  "topojsSeo": {
+    "title": "SEO",
+    "edit": "Editar SEO",
+    "actions": {
+      "edit": "Editar",
+      "translations": "Traducciones",
+      "reset": "Restablecer",
+      "cancel": "Cancelar",
+      "save": "Guardar"
+    },
+    "empty": "Los buscadores y las redes sociales usan el título, la descripción y la imagen por defecto.",
+    "preview": {
+      "google": "Vista previa en Google",
+      "social": "Vista previa al compartir"
+    },
+    "sections": {
+      "search": "Buscadores",
+      "social": "Redes sociales (Open Graph)",
+      "advanced": "Avanzado"
+    },
+    "fields": {
+      "robots": "Robots",
+      "title": "Título",
+      "titleHint": "Es el titular del resultado. Vacío: el título de {{entity}}.",
+      "description": "Meta descripción",
+      "descriptionHint": "Aparece bajo el título en los resultados. Vacía: el inicio de la descripción de {{entity}}.",
+      "canonicalUrl": "URL canónica",
+      "canonicalUrlHint": "Solo si otra URL tiene el mismo contenido. Una URL absoluta o una ruta como /products/camiseta.",
+      "noindex": "Ocultar en buscadores (noindex)",
+      "noindexHint": "Los buscadores no muestran esta página.",
+      "nofollow": "No seguir enlaces (nofollow)",
+      "nofollowHint": "Los buscadores no siguen los enlaces de esta página.",
+      "ogTitle": "Título al compartir",
+      "ogTitleHint": "Vacío: el título SEO.",
+      "ogDescription": "Descripción al compartir",
+      "ogDescriptionHint": "Vacía: la meta descripción.",
+      "ogImage": "Imagen al compartir",
+      "ogImageHint": "Recomendado 1200 × 630 px. Vacía: la imagen de {{entity}}.",
+      "structuredData": "Datos estructurados (JSON-LD)",
+      "structuredDataHint": "Un objeto schema.org que se añade a la página, p. ej. {\"@type\": \"FAQPage\", ...}.",
+      "upload": "Subir",
+      "remove": "Quitar"
+    },
+    "counter": "{{count}} / {{recommended}}",
+    "counterOver": "{{count}} / {{recommended}}: puede cortarse",
+    "values": {
+      "default": "Por defecto",
+      "indexed": "Indexada, enlaces seguidos"
+    },
+    "errors": {
+      "url": "Usa una URL absoluta (https://...) o una ruta que empiece por /",
+      "json": "Debe ser un objeto JSON válido",
+      "tooLong": "Como máximo {{max}} caracteres"
+    },
+    "reset": {
+      "title": "¿Restablecer el SEO?",
+      "description": "Se borran los campos SEO y se vuelven a usar los valores por defecto.",
+      "confirm": "Restablecer"
+    },
+    "toast": {
+      "saved": "SEO guardado",
+      "reset": "SEO restablecido",
+      "saveFailed": "No se pudo guardar: {{message}}",
+      "uploadFailed": "No se pudo subir la imagen: {{message}}"
+    },
+    "entities": {
+      "product": "el producto",
+      "category": "la categoría",
+      "collection": "la colección"
+    }
+  }
+}
